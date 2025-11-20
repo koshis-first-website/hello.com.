@@ -1,0 +1,82 @@
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+background-color: #f0f0f0;
+font-family: Arial, sans-serif;
+}
+
+#calculator {
+border: 1px solid #ccc;
+border-radius: 10px;
+padding: 20px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+background-color: #333; /* Dark background for calculator body */
+}
+
+/* --- Display Screen --- */
+#display {
+width: 100%;
+height: 70px;
+background-color: #222;
+color: #fff;
+border: none;
+border-radius: 5px;
+margin-bottom: 10px;
+text-align: right;
+padding: 0 15px;
+font-size: 2.5em;
+box-sizing: border-box;
+}
+
+/* --- Button Grid Layout (6 Rows, 4 Columns) --- */
+.buttons {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-gap: 10px;
+}
+
+/* --- Button Styling --- */
+button {
+padding: 15px;
+font-size: 1.2em;
+border: none;
+border-radius: 5px;
+background-color: #555; /* Dark gray for numbers */
+color: white;
+cursor: pointer;
+transition: background-color 0.1s;
+}
+
+button:hover {
+background-color: #777;
+}
+
+/* Specific button colors */
+.operator {
+background-color: #ff9500; /* Orange for operators (+, -, ×, ÷) */
+}
+.operator:hover {
+background-color: #e08500;
+}
+
+.function, .memory {
+background-color: #a3a3a3; /* Light gray for AC, +/-, % */
+color: #333;
+}
+.function:hover, .memory:hover {
+background-color: #b0b0b0;
+}
+
+.equals {
+background-color: #007aff; /* Blue for equals */
+}
+.equals:hover {
+background-color: #006ce0;
+}
+
+.zero {
+grid-column: span 2; /* Makes the '0' button wider */
+}
